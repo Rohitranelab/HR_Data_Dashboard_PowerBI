@@ -121,33 +121,14 @@ HR-Data-Dashboard/
 
 ## 📷 Dashboard Preview
 
-Add screenshots of your dashboard inside the **Images** folder.
-
-Example:
-
-```text
-Images/
-│
-├── Home.png
-├── Sale Performance.png
-└── Details Tab.png
-```
-
-Then display them in the README:
-
-```markdown
 ## 🏠 Home
-
-![Home](Images/Home.png)
+[Home](https://github.com/Rohitranelab/HR_Data_Dashboard_PowerBI/blob/main/Images/Home.png)
 
 ## 📈 Sale Performance
-
-![Sale Performance](Images/Sale%20Performance.png)
+[Sale Performance](https://github.com/Rohitranelab/HR_Data_Dashboard_PowerBI/blob/main/Images/Sale%20Performance.png)
 
 ## 📋 Details Tab
-
-![Details Tab](Images/Details%20Tab.png)
-```
+[Details Tab](https://github.com/Rohitranelab/HR_Data_Dashboard_PowerBI/blob/main/Images/Details%20Tab.png)
 
 ---
 
@@ -206,10 +187,3 @@ git clone https://github.com/Rohitranelab/HR_Data_Dashboard_PowerBI.git
 **Rohit Rane**
 
 - GitHub: https://github.com/Rohitranelab
-- LinkedIn: *(Add your LinkedIn Profile)*
-
----
-
-## 📜 License
-
-This project is intended for educational and portfolio purposes.
